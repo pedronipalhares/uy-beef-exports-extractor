@@ -1,0 +1,22 @@
+{
+  "name": "Uruguay · Beef exports",
+  "hosts": [
+    "www.inac.uy"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "uy_beef_exports",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "UY_CATTLE_EXPORTS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
